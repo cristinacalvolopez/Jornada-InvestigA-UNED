@@ -3,7 +3,7 @@
 Repositorio oficial con los materiales de la jornada "Metodología de Investigación en Ciencias Sociales con Inteligencia Artificial".
 
 ## Organización
-Evento organizado por el **Proyecto PEG-IAG** en colaboración con el **Departamento de Sociología I**, el **Máster Universitario en Comunicación, Cultura, Sociedad y Política** y **UNED Madrid**.
+Evento organizado por el **Proyecto PEC-IAG** en colaboración con el **Departamento de Sociología I**, el **Máster Universitario en Comunicación, Cultura, Sociedad y Política** y **UNED Madrid**.
 
 ## Estructura
 * `01-Mesa-Imagenes-Digital/`
