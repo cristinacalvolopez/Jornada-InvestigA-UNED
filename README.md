@@ -12,4 +12,4 @@ Evento organizado por el **Proyecto PEC-IAG** en colaboración con el **Departam
 * `04-Mesa-Datos-Spotify-Cuantitativo/`
 
 ## Licencia y Atribución
-Este proyecto se distribuye bajo la **Licencia MIT**. Al utilizar o adaptar estos materiales, debes mantener el aviso de copyright original incluido en los archivos y citar la fuente en cualquier trabajo académico o publicación resultante siguiendo este formato: *Proyecto PEG-IAG (2026). Jornada de Innovación: InvestigA. UNED.*
+Este proyecto se distribuye bajo la **Licencia MIT**. Al utilizar o adaptar estos materiales, debes mantener el aviso de copyright original incluido en los archivos y citar la fuente en cualquier trabajo académico o publicación resultante siguiendo este formato: *Proyecto PEC-IAG (2026). Jornada de Innovación: InvestigA. UNED.*
